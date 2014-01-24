@@ -2,7 +2,7 @@ Summary: A garbage collector for C and C++
 Name:    gc
 %global base_ver 7.2
 Version: 7.2d
-Release: 4%{?dist}
+Release: 6%{?dist}
 
 Group:   System Environment/Libraries
 License: BSD
@@ -148,6 +148,12 @@ rm -rf %{buildroot}
 
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 7.2d-6
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 7.2d-5
+- Mass rebuild 2013-12-27
+
 * Wed Oct 30 2013 Pavel Raiskup <praiskup@redhat.com> - 7.2d-4
 - add support for aarch64 (#969817)
 - ignore testsuite results only for powerpc
